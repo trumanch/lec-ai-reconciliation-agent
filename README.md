@@ -181,7 +181,7 @@ No external database or service is required.
 Clone the repository:
 
 ```bash
-git clone <repository-url>
+git clone <https://github.com/trumanch/lec-ai-reconciliation-agent.git>
 cd lec-ai-assessment
 ```
 
