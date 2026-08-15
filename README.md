@@ -181,8 +181,8 @@ No external database or service is required.
 Clone the repository:
 
 ```bash
-git clone <https://github.com/trumanch/lec-ai-reconciliation-agent.git>
-cd lec-ai-assessment
+git clone https://github.com/trumanch/lec-ai-reconciliation-agent.git
+cd lec-ai-reconciliation-agent
 ```
 
 Create a virtual environment.
