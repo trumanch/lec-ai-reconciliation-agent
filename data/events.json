@@ -1,0 +1,37 @@
+[
+  {
+    "event_id": 1,
+    "type": "update",
+    "record_id": 1,
+    "data": {
+      "name": "Alice",
+      "status": "inactive",
+      "version": 2
+    }
+  },
+  {
+    "event_id": 2,
+    "type": "create",
+    "record_id": 4,
+    "data": {
+      "name": "Diana",
+      "status": "active",
+      "version": 1
+    }
+  },
+  {
+    "event_id": 3,
+    "type": "delete",
+    "record_id": 3
+  },
+  {
+    "event_id": 4,
+    "type": "update",
+    "record_id": 2,
+    "data": {
+      "name": "Bob",
+      "status": "suspended",
+      "version": 2
+    }
+  }
+]

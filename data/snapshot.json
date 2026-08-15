@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "name": "Alice",
+    "status": "active",
+    "version": 1
+  },
+  {
+    "id": 2,
+    "name": "Bob",
+    "status": "active",
+    "version": 1
+  },
+  {
+    "id": 3,
+    "name": "Charlie",
+    "status": "inactive",
+    "version": 1
+  }
+]
